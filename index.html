@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Finance App</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div id="loader">
+  <div class="spinner"></div>
+  <p>Loading Finance Tools...</p>
+</div>
+
+<!-- Background Video -->
+<video autoplay muted loop id="bg-video">
+  <source src="https://cdn.pixabay.com/vimeo/484160501/finance-6079.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+<!-- Overlay -->
+<div class="overlay">
+  <div class="container">
+    <h1>Finance Calculators</h1>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <div class="tab active" data-tab="emi">Loan EMI</div>
+      <div class="tab" data-tab="investment">Investment</div>
+      <div class="tab" data-tab="sip">SIP</div>
+      <div class="tab" data-tab="fd">FD</div>
+      <div class="tab" data-tab="rd">RD</div>
+      <div class="tab" data-tab="gold">Gold</div>
+      <div class="tab" data-tab="loanExtra">Extra Loan</div>
+    </div>
+
+    <!-- Panels -->
+    <div class="panel emi active">
+      <label>Principal Amount:</label>
+      <input type="number" id="loanPrincipal" placeholder="₹ 500000">
+      <label>Annual Interest Rate (%):</label>
+      <input type="number" id="loanRate" placeholder="7.5">
+      <label>Tenure (Years):</label>
+      <input type="number" id="loanTenure" placeholder="5">
+      <button id="emiBtn">Calculate EMI</button>
+      <div class="result" id="emiResult"></div>
+    </div>
+
+    <div class="panel investment">
+      <label>Principal Amount:</label>
+      <input type="number" id="investPrincipal" placeholder="₹ 10000">
+      <label>Annual Interest Rate (%):</label>
+      <input type="number" id="investRate" placeholder="8">
+      <label>Time (Years):</label>
+      <input type="number" id="investTime" placeholder="5">
+      <label>Compounding Frequency:</label>
+      <input type="number" id="investFreq" placeholder="1">
+      <button id="investBtn">Calculate Future Value</button>
+      <div class="result" id="investResult"></div>
+    </div>
+
+    <div class="panel sip">
+      <label>Monthly SIP Amount:</label>
+      <input type="number" id="sipAmount" placeholder="₹ 5000">
+      <label>Expected Annual Return (%):</label>
+      <input type="number" id="sipRate" placeholder="12">
+      <label>Time (Years):</label>
+      <input type="number" id="sipTime" placeholder="5">
+      <button id="sipBtn">Calculate SIP</button>
+      <div class="result" id="sipResult"></div>
+    </div>
+
+    <div class="panel fd">
+      <label>Principal Amount:</label>
+      <input type="number" id="fdPrincipal" placeholder="₹ 100000">
+      <label>Annual Interest Rate (%):</label>
+      <input type="number" id="fdRate" placeholder="6.5">
+      <label>Time (Years):</label>
+      <input type="number" id="fdTime" placeholder="3">
+      <button id="fdBtn">Calculate FD</button>
+      <div class="result" id="fdResult"></div>
+    </div>
+
+    <div class="panel rd">
+      <label>Monthly RD Amount:</label>
+      <input type="number" id="rdAmount" placeholder="₹ 5000">
+      <label>Annual Interest Rate (%):</label>
+      <input type="number" id="rdRate" placeholder="7">
+      <label>Time (Years):</label>
+      <input type="number" id="rdTime" placeholder="5">
+      <button id="rdBtn">Calculate RD</button>
+      <div class="result" id="rdResult"></div>
+    </div>
+
+    <div class="panel gold">
+      <label>Gold Purchase Amount:</label>
+      <input type="number" id="goldAmount" placeholder="₹ 50000">
+      <label>Expected Annual Growth (%):</label>
+      <input type="number" id="goldRate" placeholder="8">
+      <label>Time (Years):</label>
+      <input type="number" id="goldTime" placeholder="5">
+      <button id="goldBtn">Calculate Gold</button>
+      <div class="result" id="goldResult"></div>
+    </div>
+
+    <div class="panel loanExtra">
+      <label>Principal Amount:</label>
+      <input type="number" id="extraPrincipal" placeholder="₹ 200000">
+      <label>Annual Interest Rate (%):</label>
+      <input type="number" id="extraRate" placeholder="10">
+      <label>Time (Years):</label>
+      <input type="number" id="extraTime" placeholder="3">
+      <button id="extraBtn">Calculate</button>
+      <div class="result" id="extraResult"></div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
